@@ -31,7 +31,7 @@ dialog{border:1px solid #3b5274;border-radius:16px;background:#101827;color:var(
 <div class="field"><label>VERIFIER</label><input id="verifier" maxlength="50"></div><div class="field"><label>PLAYER RECORDS</label><input id="records" type="number" min="0" value="0"></div>
 <div class="field full"><label>SHOWCASE URL</label><input id="video" type="url" placeholder="https://..."></div><div class="field full"><label>NOTES</label><textarea id="notes" rows="2" maxlength="240"></textarea></div></div><div class="ma"><button type="button" class="btn" data-close="editDialog">Cancel</button><button class="btn primary">Save Level</button></div></form></dialog>
 <script>
-const KEY='rscl_data_v2',PINKEY='rscl_admin_pin_v2';let data=[],admin=false,editing=null,setup=false;
+const KEY='rscl_data_v2',PINKEY='rscl_admin_pin_v3';let data=[],admin=false,editing=null,setup=false;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function load(){try{data=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(data))data=[]}catch{data=[]}}
