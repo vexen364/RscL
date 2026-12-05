@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14"><title>RSCL — RickGDPS Spam Challenge List</title>
+<style>
+:root{--bg:#080b14;--p:#101827;--p2:#162238;--line:#293953;--txt:#eef5ff;--muted:#91a1ba;--c:#43e8ff;--m:#ff4fd8;--g:#65f2b0;--y:#ffd36a;--r:#ff7188}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% -10%,#183052 0,transparent 42%),radial-gradient(ellipse at 90% 4%,#35143b 0,transparent 34%),var(--bg);color:var(--txt);font:15px/1.5 system-ui,sans-serif}.wrap{width:min(1080px,calc(100% - 28px));margin:auto}
+header{border-bottom:1px solid #ffffff18;padding:18px 0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--c),#6876ff,var(--m));display:grid;place-items:center;color:#07101b;font-weight:1000;font-size:20px}.brand b{letter-spacing:1.6px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px}.btn{border:1px solid var(--line);background:#17243a;color:var(--txt);padding:9px 13px;border-radius:10px;font-weight:700;cursor:pointer}.btn:hover{border-color:var(--c)}.primary{background:linear-gradient(100deg,#19bcd5,#6977ff);border:0;color:#06101a}.danger{color:var(--r);border-color:#ff718855}.status{font-size:10px;letter-spacing:1px;border:1px solid #65f2b055;color:var(--g);padding:6px 10px;border-radius:99px}
+.hero{padding:38px 0 18px}.kicker{color:var(--c);font-size:11px;letter-spacing:3px;font-weight:800}h1{font-size:clamp(35px,7vw,58px);line-height:1.02;letter-spacing:-2px;margin:10px 0}h1 span{background:linear-gradient(90deg,var(--c),#a2aaff,var(--m));color:transparent;background-clip:text}.desc{color:var(--muted);max-width:680px;margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}.stat{border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:#111b2cdd}.stat strong{display:block;font-size:24px}.stat small{color:var(--muted);font-size:10px;letter-spacing:1.3px}.stat:nth-child(1) strong{color:var(--c)}.stat:nth-child(2) strong{color:var(--g)}.stat:nth-child(3) strong{color:var(--m)}
+.tools{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 12px}.tools input{flex:1;min-width:180px}input,select,textarea{background:#0a1120;color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:10px 11px;font:inherit;min-width:0}select{max-width:170px}.section{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}.section b{letter-spacing:1.4px;font-size:13px}.muted{color:var(--muted);font-size:12px}.tablebox{border:1px solid var(--line);border-radius:15px;overflow:auto;background:#0d1421dd}table{width:100%;border-collapse:collapse;min-width:680px}th{text-align:left;background:#141f32;color:var(--muted);font-size:10px;letter-spacing:1.2px;padding:12px}td{padding:13px 12px;border-top:1px solid #ffffff0c}tbody tr:hover{background:#17243a88}.rank{color:var(--c);font-weight:900;font-size:17px}.name{font-weight:800}.sub{color:var(--muted);font-size:11px}.pill{display:inline-block;border-radius:99px;padding:4px 8px;font-size:10px;font-weight:800;border:1px solid #65f2b055;color:var(--g);background:#65f2b012}.pending{border-color:#ffd36a55;color:var(--y);background:#ffd36a12}.banned{border-color:#ff718855;color:var(--r);background:#ff718812}.rowbtn{padding:5px 8px;margin:2px}.empty{text-align:center;padding:35px;color:var(--muted)}.notice{margin:15px 0 30px;padding:12px 14px;border:1px solid #43e8ff30;background:#43e8ff09;border-radius:11px;color:#b9cbe0;font-size:12px}footer{border-top:1px solid #ffffff15;padding:20px 0 28px;color:var(--muted);font-size:11px}
+dialog{border:1px solid #3b5274;border-radius:16px;background:#101827;color:var(--txt);width:min(520px,calc(100% - 24px));padding:0;box-shadow:0 30px 100px #000c}dialog::backdrop{background:#02040acc;backdrop-filter:blur(4px)}.mh{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.mh b{letter-spacing:1px}.mb{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:11px}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:10px;letter-spacing:1px;color:var(--muted)}.full{grid-column:1/-1}.ma{padding:0 18px 18px;display:flex;justify-content:flex-end;gap:8px}.close{border:0;background:none;color:var(--muted);font-size:22px;cursor:pointer}.loginbody{padding:20px}.loginbody p{color:var(--muted);font-size:13px}.loginbody input{width:100%;margin:7px 0 12px}
+@media(max-width:600px){.brand b{font-size:13px}.status{font-size:9px}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:20px}.stat small{font-size:8px}.mb{grid-template-columns:1fr}.full{grid-column:auto}}
+</style></head>
+<body>
+<header><div class="wrap top"><div class="brand"><div class="logo">R</div><div><b>RICKGDPS SPAM LIST</b><small>COMMUNITY CHALLENGE RANKING</small></div></div><div style="display:flex;align-items:center;gap:8px"><span class="status" id="role">PUBLIC VIEW</span><button class="btn" id="authBtn">Admin Login</button></div></div></header>
+<main class="wrap">
+<section class="hero"><div class="kicker">RICKGDPS // SPAM CHALLENGES</div><h1>THE <span>SPAM</span><br>LEADERBOARD.</h1><p class="desc">A custom community ranking hub for spam-focused Geometry Dash levels on RickGDPS. Browse the list publicly; only the list admin controls entries and bans.</p>
+<div class="stats"><div class="stat"><strong id="total">0</strong><small>ACTIVE LEVELS</small></div><div class="stat"><strong id="verified">0</strong><small>VERIFIED</small></div><div class="stat"><strong id="bannedTotal">0</strong><small>BANNED LEVELS</small></div></div></section>
+<div class="tools"><input id="search" placeholder="Search level, creator, verifier..."><select id="filter"><option value="active">Active levels</option><option value="banned">Banned levels</option><option value="all">All levels</option></select><select id="sort"><option value="rank">Top rank first</option><option value="cps">Highest CPS</option><option value="name">Name A–Z</option></select><button class="btn primary" id="add" hidden>＋ Add Level</button></div>
+<div class="section"><b id="listTitle">◈ LEVEL RANKING</b><span class="muted" id="count">0 results</span></div>
+<div class="tablebox"><table><thead><tr><th>RANK</th><th>LEVEL / CREATOR</th><th>PEAK CPS</th><th>DURATION</th><th>STATUS</th><th>RECORDS</th><th id="manageHead" hidden>ADMIN</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty">No levels here yet. Admin can add the first entry after logging in.</div></div>
+<div class="notice">⚠ Independent community list — not an official RickGDPS ranking. This version stores data in this browser only. The admin login is a local prototype, not secure authentication for a public website.</div>
+</main><footer><div class="wrap">RSCL · RICKGDPS SPAM CHALLENGE LIST <span style="float:right">DARK NEON EDITION</span></div></footer>
+
+<dialog id="authDialog"><div class="mh"><b id="authTitle">ADMIN LOGIN</b><button class="close" data-close="authDialog">×</button></div><div class="loginbody"><p id="authHint">Enter your admin password to manage the list.</p><label class="muted" for="pass">ADMIN PASSWORD</label><input id="pass" type="password" autocomplete="current-password" placeholder="Password"><div class="ma" style="padding:0"><button class="btn" data-close="authDialog">Cancel</button><button class="btn primary" id="authSubmit">Continue</button></div><p id="authError" style="color:var(--r);min-height:18px"></p></div></dialog>
+<dialog id="editDialog"><form id="levelForm"><div class="mh"><b id="formTitle">ADD LEVEL</b><button type="button" class="close" data-close="editDialog">×</button></div><div class="mb">
+<div class="field"><label>LEVEL NAME *</label><input id="name" required maxlength="70"></div><div class="field"><label>CREATOR</label><input id="creator" maxlength="50"></div>
+<div class="field"><label>RICKGDPS LEVEL ID</label><input id="levelid" maxlength="30"></div><div class="field"><label>PEAK CPS</label><input id="cps" type="number" min="0" max="9999" step=".1"></div>
+<div class="field"><label>SPAM DURATION</label><input id="duration" placeholder="e.g. 00:30" maxlength="30"></div><div class="field"><label>STATUS</label><select id="status"><option>Pending</option><option>Verified</option></select></div>
+<div class="field"><label>VERIFIER</label><input id="verifier" maxlength="50"></div><div class="field"><label>PLAYER RECORDS</label><input id="records" type="number" min="0" value="0"></div>
+<div class="field full"><label>SHOWCASE URL</label><input id="video" type="url" placeholder="https://..."></div><div class="field full"><label>NOTES</label><textarea id="notes" rows="2" maxlength="240"></textarea></div></div><div class="ma"><button type="button" class="btn" data-close="editDialog">Cancel</button><button class="btn primary">Save Level</button></div></form></dialog>
+<script>
+const KEY='rscl_data_v2',PINKEY='rscl_admin_pin_v2';let data=[],admin=false,editing=null,setup=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function load(){try{data=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(data))data=[]}catch{data=[]}}
+function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
+function rank(){data.filter(x=>!x.banned).sort((a,b)=>(Number(b.cps)||0)-(Number(a.cps)||0)).forEach((x,i)=>x.rank=i+1)}
+function render(){
+ rank();const q=$('search').value.toLowerCase().trim(),f=$('filter').value,s=$('sort').value;
+ let a=data.filter(x=>(f==='all'||(f==='banned'?x.banned:!x.banned))&&[x.name,x.creator,x.verifier,x.levelid].join(' ').toLowerCase().includes(q));
+ a.sort((x,y)=>s==='cps'?(Number(y.cps)||0)-(Number(x.cps)||0):s==='name'?x.name.localeCompare(y.name):(x.rank||9999)-(y.rank||9999));
+ $('total').textContent=data.filter(x=>!x.banned).length;$('verified').textContent=data.filter(x=>!x.banned&&x.status==='Verified').length;$('bannedTotal').textContent=data.filter(x=>x.banned).length;
+ $('count').textContent=a.length+' result'+(a.length===1?'':'s');$('listTitle').textContent=f==='banned'?'◈ BANNED LEVELS':'◈ LEVEL RANKING';$('empty').style.display=a.length?'none':'block';
+ $('rows').innerHTML=a.map(x=>`<tr><td class="rank">${x.banned?'—':'#'+x.rank}</td><td><div class="name">${esc(x.name)}</div><div class="sub">${esc(x.creator||'Unknown creator')}${x.levelid?' · ID '+esc(x.levelid):''}</div></td><td>${x.cps?esc(x.cps)+' CPS':'—'}</td><td>${esc(x.duration||'—')}</td><td><span class="pill ${x.banned?'banned':x.status==='Verified'?'':'pending'}">${x.banned?'BANNED':esc(x.status)}</span></td><td>${Number(x.records)||0}</td>${admin?`<td>${x.banned?`<button class="btn rowbtn" data-unban="${x.uid}">Unban</button>`:`<button class="btn rowbtn" data-edit="${x.uid}">Edit</button><button class="btn rowbtn danger" data-ban="${x.uid}">Ban</button>`}</td>`:''}</tr>`).join('');
+}
+function setAdmin(v){admin=v;$('role').textContent=admin?'ADMIN MODE':'PUBLIC VIEW';$('role').style.color=admin?'var(--m)':'var(--g)';$('authBtn').textContent=admin?'Logout':'Admin Login';$('add').hidden=!admin;$('manageHead').hidden=!admin;render()}
+function authOpen(){
+ setup=!localStorage.getItem(PINKEY);
+ // Use the browser's native prompt: more compatible with embedded mobile previews.
+ const p=window.prompt(setup?'Create your RSCL admin password (at least 6 characters):':'Enter your RSCL admin password:');
+ if(p===null)return;
+ if(!p){window.alert('Please enter a password.');return;}
+ if(setup){
+   if(p.length<6){window.alert('Use at least 6 characters, then try again.');return;}
+   try{localStorage.setItem(PINKEY,p);}catch(e){window.alert('This browser is blocking local storage. Open the HTML file in Safari or another browser.');return;}
+   setAdmin(true);window.alert('Admin mode enabled on this device.');
+ }else if(p===localStorage.getItem(PINKEY)){
+   setAdmin(true);window.alert('Login successful. Admin mode enabled.');
+ }else window.alert('Incorrect password. Try again.');
+}
+$('authBtn').onclick=()=>admin?setAdmin(false):authOpen();
+$('authSubmit').onclick=()=>{const p=$('pass').value;if(!p){$('authError').textContent='Enter a password.';return}if(setup){if(p.length<6){$('authError').textContent='Use at least 6 characters.';return}localStorage.setItem(PINKEY,p);setAdmin(true);$('authDialog').close()}else if(p===localStorage.getItem(PINKEY)){setAdmin(true);$('authDialog').close()}else $('authError').textContent='Incorrect password.'};
+$('pass').addEventListener('keydown',e=>{if(e.key==='Enter')$('authSubmit').click()});
+function openEdit(x){if(!admin)return;editing=x?.uid||null;$('levelForm').reset();$('formTitle').textContent=x?'EDIT LEVEL':'ADD LEVEL';for(const k of ['name','creator','levelid','cps','duration','status','verifier','records','video','notes'])$(k).value=x?x[k]??'':(k==='status'?'Pending':k==='records'?0:'');$('editDialog').showModal()}
+$('add').onclick=()=>openEdit(null);
+$('levelForm').onsubmit=e=>{e.preventDefault();if(!admin)return;const o={name:$('name').value.trim(),creator:$('creator').value.trim(),levelid:$('levelid').value.trim(),cps:$('cps').value,duration:$('duration').value.trim(),status:$('status').value,verifier:$('verifier').value.trim(),records:Math.max(0,Number($('records').value)||0),video:$('video').value.trim(),notes:$('notes').value.trim(),banned:false};if(!o.name)return;if(editing){const old=data.find(x=>x.uid===editing);if(old)Object.assign(old,o)}else data.push({uid:Date.now().toString(36)+Math.random().toString(36).slice(2,7),...o});save();$('editDialog').close()};
+$('rows').onclick=e=>{if(!admin)return;const b=e.target.closest('button');if(!b)return;let x=data.find(z=>z.uid===(b.dataset.edit||b.dataset.ban||b.dataset.unban));if(!x)return;if(b.dataset.edit)openEdit(x);if(b.dataset.ban&&confirm('Ban '+x.name+'? It will be removed from the active ranking.')){x.banned=true;save()}if(b.dataset.unban){x.banned=false;save()}};
+$('search').oninput=render;$('filter').onchange=render;$('sort').onchange=render;
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
+load();setAdmin(false);
+</script></body></html>
